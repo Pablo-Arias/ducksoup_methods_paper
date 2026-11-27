@@ -45,10 +45,10 @@ all_data=data.frame( measure, participant_condition , interacting_partner, other
 ## -------------------------------------- ##
 
 # Choose the question you want to anlayse
-#question = "conversation_quality"
+question = "conversation_quality"
 #question = "liked"
 #question = "other_liked"
-question = "video_conf_quality"
+#question = "video_conf_quality"
 
 clean_data <- all_data[all_data$question_content == question,]
 
@@ -72,8 +72,8 @@ aov.out
 aov.out = anova(nul,v3)
 aov.out
 
-#Interaction
-aov.out = anova(nul,v3)
+#Interaction (1 df): additive model vs full model
+aov.out = anova(v2,v3)
 aov.out
 
 #summary

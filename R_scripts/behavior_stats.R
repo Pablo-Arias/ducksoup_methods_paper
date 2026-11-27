@@ -70,8 +70,8 @@ aov.out
 aov.out = anova(nul,v3)
 aov.out
 
-#Interaction
-aov.out = anova(nul,v3)
+#Interaction (1 df): additive model vs full model
+aov.out = anova(v2,v3)
 aov.out
 
 #summary
